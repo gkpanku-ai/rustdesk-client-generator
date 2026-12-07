@@ -45,18 +45,18 @@ env:
   # This values are normally passed from the rdgen server via an encrypted zip
 
   androidappid: "it.mynet.aiuto"
-  apiServer: "rustdesk.mynet.it:21114"
-  appname: "MyNet Assistenza Tecnica"
-  compname: "MyNet"
-  downloadLink: "https://aiuto.mynet.it/"
-  filename: "mynet-assistenza-tecnica"
-  key: "Qy3s10jVjXij5rmbRArE4bAyRCrlDAx8WX+UdIwMiCw="
-  server: "rustdesk.mynet.it"
-  urlLink: "https://aiuto.mynet.it/"
+  apiServer: ""
+  appname: "Support-Wifirst"
+  compname: "wifirst"
+  downloadLink: ""
+  filename: "support-wifirst"
+  key: "MUq3Cjdxcu+Ha78XTr32FO5NVA0PVzuEFnmW+VgdScw="
+  server: "46.193.2.87"
+  urlLink: ""
 
   # Logo
-  iconlink_url: "https://raw.githubusercontent.com/mynetit/rustdesk-client-generator/master/img/logo.png"
-  logolink_url: "https://raw.githubusercontent.com/mynetit/rustdesk-client-generator/master/img/logo.png"
+  iconlink_url: "false"
+  logolink_url: "false"
   privacylink_url: "false"
 
   # Features
